@@ -1,0 +1,5 @@
+employee_id, name,          check_in, check_out, status
+EMP001,      John Smith,    09: 05,   18: 30,    present
+EMP002,      Sarah Jones,   08: 45,   17: 15,    present
+EMP003,      Mike Brown,    00: 00,   00: 00,    absent
+EMP004,      Lisa Ray,      09: 45,   18: 00     late

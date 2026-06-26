@@ -1,0 +1,22 @@
+{
+  "company": {
+    "name": "TechCorp Pvt Ltd",
+    "workingDaysPerMonth": 26,
+    "workingHoursPerDay": 8
+  },
+  "salary": {
+    "overtimeMultiplier": 1.5,
+    "lateDeducationPerMinute": 2,
+    "absenceDeducationPerDay": true
+  },
+  "schedule": {
+    "dailyReportTime": "0 8 * * *",
+    "monthlyPayrollTime": "0 9 1 * *",
+    "clenuptime": "0 0 1 * *"
+  },
+  "rules": {
+    "maxLeavesPerMonth": 2,
+    "graceTimeMinutes": 15,
+    "overtimeAfterHours": 9
+  }
+}

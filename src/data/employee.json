@@ -1,0 +1,42 @@
+[
+  {
+    "id": "EMP001",
+    "name": "John Smith",
+    "department": "Engineering",
+    "position": "Developer",
+    "basicSalary": 50000,
+    "joinDate": "2024-01-15"
+  },
+  {
+    "id": "EMP002",
+    "name": "Sarah Jones",
+    "department": "HR",
+    "position": "Manager",
+    "basicSalary": 65000,
+    "joinDate": "2024-06-01"
+  },
+  {
+    "id": "EMP003",
+    "name": "Alice Marcus",
+    "department": "Engineering",
+    "position": "Developer",
+    "basicSalary": 50000,
+    "joinDate": "2024-01-15"
+  },
+  {
+    "id": "EMP004",
+    "name": "Bob",
+    "department": "Engineering",
+    "position": "Frotnend",
+    "basicSalary": 30000,
+    "joinDate": "2024-01-15"
+  },
+  {
+    "id": "EMP005",
+    "name": "Max cube",
+    "department": "Engineering",
+    "position": "Backend",
+    "basicSalary": 40000,
+    "joinDate": "2024-01-15"
+  }
+]
